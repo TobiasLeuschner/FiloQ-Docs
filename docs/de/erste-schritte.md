@@ -2,7 +2,8 @@
 
 ## Installation
 
-FiloQ gibt es im App Store (iPhone und iPad) und bei Google Play (Android). Such nach „FiloQ“.
+- **iPhone und iPad:** [FiloQ im App Store](https://apps.apple.com/de/app/filoq-filamentverwaltung/id6832207903)
+- **Android:** Google Play (derzeit im Test)
 
 ## Der erste Start
 

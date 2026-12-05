@@ -2,8 +2,8 @@
 
 ## Install
 
-FiloQ is available in the App Store (iPhone and iPad) and on Google Play (Android). Search for
-"FiloQ".
+- **iPhone and iPad:** [FiloQ in the App Store](https://apps.apple.com/app/id6832207903)
+- **Android:** Google Play (currently in testing)
 
 ## The first start
 
