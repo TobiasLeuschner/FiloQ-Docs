@@ -1,0 +1,21 @@
+/* FiloQ brand colours, as on filoq.de */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0e7c6b;
+  --md-primary-fg-color--light: #12927e;
+  --md-primary-fg-color--dark: #0a6457;
+  --md-accent-fg-color: #f58c28;
+  --md-typeset-a-color: #0e7c6b;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0a6457;
+  --md-primary-fg-color--light: #0e7c6b;
+  --md-primary-fg-color--dark: #06372f;
+  --md-accent-fg-color: #f58c28;
+  --md-typeset-a-color: #3fbfa8;
+}
+
+.md-header__button.md-logo img {
+  height: 1.8rem;
+}

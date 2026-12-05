@@ -24,20 +24,23 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Light mode
-  icon:
-    logo: material/printer-3d-nozzle
+  logo: assets/images/logo.png
+  favicon: assets/images/favicon.png
+
+extra_css:
+  - assets/stylesheets/brand.css
 
 markdown_extensions:
   - admonition
