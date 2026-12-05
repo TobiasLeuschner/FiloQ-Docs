@@ -1,0 +1,145 @@
+site_name: FiloQ Documentation
+site_description: Filament inventory for 3D printing – on your device or with Spoolman
+site_author: Tobias Leuschner
+# The published address. Also in docs/CNAME. Without a custom domain:
+# https://<user>.github.io/<repo>/ (and delete docs/CNAME).
+site_url: https://docs.filoq.de/
+copyright: © 2026 Tobias Leuschner · FiloQ is an unofficial client, not affiliated with the Spoolman project.
+
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+  icon:
+    logo: material/printer-3d-nozzle
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+      # Keeps umlauts in anchors (#spulen-und-ams-fächer), as GitHub does.
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+
+extra:
+  social:
+    - icon: material/web
+      link: https://www.filoq.de
+      name: filoq.de
+    - icon: material/email
+      link: mailto:info@filoq.de
+      name: info@filoq.de
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: de
+          name: Deutsch
+          build: true
+          site_name: FiloQ-Dokumentation
+          site_description: Filamentverwaltung für den 3D-Druck – auf dem Gerät oder mit Spoolman
+          nav:
+            - Start: index.md
+            - Einstieg:
+                - erste-schritte.md
+                - bibliothek-auf-dem-geraet.md
+                - spoolman.md
+            - Im Alltag:
+                - dashboard.md
+                - bestand.md
+                - assistent.md
+                - lagerorte.md
+                - scannen.md
+                - etiketten.md
+                - nfc-tags.md
+            - Drucken:
+                - drucker.md
+                - druckdateien.md
+            - Pflege und Bestand:
+                - trocknung.md
+                - nachkauf.md
+                - sensoren.md
+                - mitteilungen.md
+            - Einstellungen und Daten:
+                - einstellungen.md
+                - zusatzfelder.md
+                - export-backup.md
+            - Referenz:
+                - referenz.md
+                - datenschutz.md
+                - faq.md
+                - Changelog (Englisch): changelog.md
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started.md
+      - library-on-device.md
+      - spoolman.md
+  - Everyday use:
+      - dashboard.md
+      - inventory.md
+      - wizard.md
+      - locations.md
+      - scanning.md
+      - labels.md
+      - nfc-tags.md
+  - Printing:
+      - printers.md
+      - print-files.md
+  - Care and stock:
+      - drying.md
+      - restock.md
+      - sensors.md
+      - notifications.md
+  - Settings and data:
+      - settings.md
+      - extra-fields.md
+      - export-backup.md
+  - Reference:
+      - reference.md
+      - privacy.md
+      - faq.md
+      - changelog.md
