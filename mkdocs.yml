@@ -3,7 +3,7 @@ site_description: Filament inventory for 3D printing – on your device or with 
 site_author: Tobias Leuschner
 # The published address. For a custom domain (e.g. docs.filoq.de) set it here,
 # add docs/CNAME with the domain and enter it under Settings → Pages.
-site_url: https://tobiasleuschner.github.io/FiloQ-Docs/
+site_url: https://docs.filoq.de/
 copyright: © 2026 Tobias Leuschner · FiloQ is an unofficial client, not affiliated with the Spoolman project.
 
 docs_dir: docs
