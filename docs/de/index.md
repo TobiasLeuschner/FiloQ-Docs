@@ -20,8 +20,8 @@ Website: [filoq.de](https://www.filoq.de) · Kontakt: info@filoq.de
 
 1. [Erste Schritte](erste-schritte.md): Installation, Modus wählen, Demo-Modus
 2. [Bibliothek auf diesem Gerät und iCloud-Sync](bibliothek-auf-dem-geraet.md)
-3. [Spoolman-Server verbinden](spoolman.md): Adresse, Reverse Proxy, Zertifikate, mehrere Server,
-   offline
+3. [Spoolman-Server verbinden](spoolman.md): Adresse, Anmeldung, Reverse Proxy, Zertifikate,
+   mehrere Server, offline
 
 **Im Alltag**
 
@@ -53,12 +53,22 @@ Website: [filoq.de](https://www.filoq.de) · Kontakt: info@filoq.de
 18. [Zusatzfelder und FiloQ-Felder](zusatzfelder.md)
 19. [Export und Backup](export-backup.md)
 
+**FiloQ Spoolman (Server)**
+
+20. [FiloQ Spoolman: der Server](server.md): was anders ist, Installation, Updates, Konfiguration
+21. [Anmeldung und Benutzer](server-anmeldung.md): Besitzerkonto, Berechtigungsstufen, Audit-Log,
+    ausgesperrt
+22. [API-Schlüssel und Integrationen](server-integrationen.md): Moonraker, OctoPrint, Home Assistant,
+    Skripte, Prometheus
+23. [Inventur](server-inventur.md)
+24. [Von Spoolman umziehen](server-umzug.md): Datenbank weiterverwenden oder Umzugsassistent
+
 **Referenz**
 
-20. [Formate und Integration](referenz.md): QR-Formate, Aufbau der NFC-Tags, Links, FiloQ-Felder
-21. [Datenschutz](datenschutz.md)
-22. [FAQ und Fehlerbehebung](faq.md)
-23. [Changelog (Englisch)](changelog.md)
+25. [Formate und Integration](referenz.md): QR-Formate, Aufbau der NFC-Tags, Links, FiloQ-Felder
+26. [Datenschutz](datenschutz.md)
+27. [FAQ und Fehlerbehebung](faq.md)
+28. [Changelog (Englisch)](changelog.md)
 
 ## Voraussetzungen
 
@@ -66,7 +76,7 @@ Website: [filoq.de](https://www.filoq.de) · Kontakt: info@filoq.de
 |---|---|
 | iOS / iPadOS | ab 15 (iCloud-Sync: ab 17) |
 | Android | ab 8.0 (API 26) |
-| Spoolman (optional) | 0.27.x empfohlen; ältere Versionen gehen, fehlende Funktionen werden ausgeblendet |
+| Spoolman (optional) | 0.27.x empfohlen; ältere Versionen gehen, fehlende Funktionen werden ausgeblendet. Oder [FiloQ Spoolman](server.md) |
 | Bambu-Lab-Drucker (optional) | X1, X1 Carbon, X1E, P1P, P1S, A1, A1 mini, im selben lokalen Netzwerk |
 | NFC (optional) | ab iPhone XS für Tags, die FiloQ auch bei geschlossener App öffnen; Android mit NFC |
 

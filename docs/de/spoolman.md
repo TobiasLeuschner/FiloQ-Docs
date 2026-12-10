@@ -18,18 +18,38 @@ hinzufügen**).
    - Ohne `http://` oder `https://` probiert FiloQ zuerst HTTPS und dann HTTP.
    - Leitet der Server auf HTTPS um, nimmt FiloQ die sichere Adresse.
    - Ein Unterpfad (`SPOOLMAN_BASE_PATH`) geht, eine eingefügte Adresse mit `/api/v1` am Ende auch.
-2. **Authentifizierung** (optional). Spoolman selbst hat keine Anmeldung. Nur nötig, wenn dein Server
-   hinter einem Reverse Proxy steht, der sie verlangt:
-   - HTTP Basic Auth (Benutzername und Passwort)
-   - Bearer-Token
-   - Eigene Header, zum Beispiel `CF-Access-Client-Id` und `CF-Access-Client-Secret` für Cloudflare
-     Access
+2. **Authentifizierung.** Hängt vom Server ab:
+   - **Keine** für das originale Spoolman, das keine Anmeldung hat.
+   - **Spoolman-Konto** für [FiloQ Spoolman](server.md) mit aktiver Anmeldung; siehe
+     [unten](#anmeldung-bei-filoq-spoolman). FiloQ schlägt es von selbst vor, wenn es eine aktive
+     Anmeldung findet.
+   - Nur wenn dein Server hinter einem Reverse Proxy mit Anmeldung steht: HTTP Basic Auth (Benutzername
+     und Passwort), Bearer-Token oder eigene Header, zum Beispiel `CF-Access-Client-Id` und
+     `CF-Access-Client-Secret` für Cloudflare Access.
 3. **Verbindung testen.** FiloQ zeigt die Spoolman-Version und den Datenbanktyp. Es sagt, wenn ein
    Update verfügbar ist oder der Server älter als empfohlen ist.
 4. Der Instanz einen **Namen** geben (zum Beispiel „Werkstatt“) → **FiloQ verwenden**.
 
 Zugangsdaten werden verschlüsselt im iOS-Schlüsselbund bzw. Android Keystore gespeichert, nur auf
 diesem Gerät. Sie gehen mit jeder Anfrage mit, auch bei Live-Updates und Exporten.
+
+### Anmeldung bei FiloQ Spoolman
+
+Mit **Spoolman-Konto** gibst du Benutzername und Passwort deines FiloQ-Spoolman-Kontos ein →
+**Anmelden und verbinden**.
+
+- FiloQ speichert dein Passwort nicht. Es meldet sich einmal an und legt einen eigenen
+  [API-Schlüssel](server-integrationen.md) an, den du in der Weboberfläche unter
+  **Konto → API-Schlüssel** sehen und widerrufen kannst.
+- Der Schlüssel bekommt deine eigene Berechtigungsstufe. Mit *Lesen* zeigt FiloQ alles an, kann aber
+  keinen Verbrauch buchen.
+- Ist die Instanz noch nicht eingerichtet, bietet FiloQ an, das Besitzerkonto anzulegen. Damit meldest
+  du dich dann auch in der Weboberfläche an.
+- Wird der Schlüssel widerrufen oder dein Konto deaktiviert, bittet FiloQ dich, dich neu anzumelden.
+- Ein Spoolman-Konto lässt sich nicht mit der Anmeldung eines Reverse Proxys kombinieren (Basic Auth,
+  eigene Header wie bei Cloudflare Access). Liegt deine Instanz hinter so einem Proxy, lass den Proxy
+  Anfragen an `/api` durch, oder schalte die Anmeldung in FiloQ Spoolman ab und behalte die des
+  Proxys.
 
 ### Selbstsignierte Zertifikate
 

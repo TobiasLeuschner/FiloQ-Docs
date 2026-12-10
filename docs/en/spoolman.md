@@ -16,18 +16,34 @@ Welcome screen → **Connect my Spoolman** (or later: More → Instances → **A
    - Without `http://` or `https://`, FiloQ tries HTTPS first and then HTTP.
    - If the server redirects to HTTPS, FiloQ uses the secure address.
    - A sub-path (`SPOOLMAN_BASE_PATH`) works, and a pasted address ending in `/api/v1` is fine too.
-2. **Authentication** (optional). Spoolman itself has no login. Set this only if your server is
-   behind a reverse proxy that requires it:
-   - HTTP Basic Auth (username and password)
-   - Bearer token
-   - Custom headers, for example `CF-Access-Client-Id` and `CF-Access-Client-Secret` for Cloudflare
-     Access
+2. **Authentication.** Depends on the server:
+   - **None** for original Spoolman, which has no sign-in.
+   - **Spoolman account** for [FiloQ Spoolman](server.md) with sign-in on; see
+     [below](#filoq-spoolman-sign-in). FiloQ suggests it by itself when it finds sign-in switched on.
+   - Only if your server is behind a reverse proxy that requires sign-in: HTTP Basic Auth (username
+     and password), bearer token, or custom headers, for example `CF-Access-Client-Id` and
+     `CF-Access-Client-Secret` for Cloudflare Access.
 3. **Test connection.** FiloQ shows the Spoolman version and the database type. It says when an
    update is available or when the server is older than recommended.
 4. **Name** the instance (for example "Workshop") → **Start using FiloQ**.
 
 Credentials are stored encrypted in the iOS keychain or the Android Keystore, only on this device.
 They are sent with every request, including live updates and exports.
+
+### FiloQ Spoolman sign-in
+
+With **Spoolman account**, enter your FiloQ Spoolman username and password → **Sign in and connect**.
+
+- FiloQ does not keep your password. It signs in once and creates its own
+  [API key](server-integrations.md), which you can see and revoke in the web client under
+  **Account → API keys**.
+- The key gets your own permission level. With *read*, FiloQ can show everything but not book usage.
+- If the instance has not been set up yet, FiloQ offers to create the owner account. You then use it
+  to sign in to the web client as well.
+- If the key is revoked or your account is disabled, FiloQ asks you to sign in again.
+- A Spoolman account cannot be combined with a reverse proxy's own sign-in (Basic Auth, custom headers
+  such as Cloudflare Access). If your instance sits behind such a proxy, let the proxy pass requests to
+  `/api` through, or switch FiloQ Spoolman's sign-in off and keep the proxy's.
 
 ### Self-signed certificates
 

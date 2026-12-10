@@ -109,6 +109,12 @@ plugins:
                 - einstellungen.md
                 - zusatzfelder.md
                 - export-backup.md
+            - FiloQ Spoolman (Server):
+                - server.md
+                - server-anmeldung.md
+                - server-integrationen.md
+                - server-inventur.md
+                - server-umzug.md
             - Referenz:
                 - referenz.md
                 - datenschutz.md
@@ -141,6 +147,12 @@ nav:
       - settings.md
       - extra-fields.md
       - export-backup.md
+  - FiloQ Spoolman (server):
+      - server.md
+      - server-sign-in.md
+      - server-integrations.md
+      - server-stocktake.md
+      - server-migration.md
   - Reference:
       - reference.md
       - privacy.md
