@@ -1,7 +1,9 @@
 # FiloQ documentation
 
 User documentation for **FiloQ**, the filament inventory for 3D printing on iPhone, iPad and Android:
-on its own on your device, or as a client for [Spoolman](https://github.com/Donkie/Spoolman).
+on its own on your device, or as a client for [Spoolman](https://github.com/Donkie/Spoolman). It also
+covers [FiloQ Spoolman](https://github.com/TobiasLeuschner/FiloQ-Spoolman), the Spoolman fork with
+sign-in and stocktakes.
 
 📖 **Read it at [docs.filoq.de](https://docs.filoq.de)**, or browse the Markdown here:
 
